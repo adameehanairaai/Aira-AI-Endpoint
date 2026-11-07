@@ -43,21 +43,18 @@ Tired of paying $20/month for AI subscriptions, hitting `429 Too Many Requests` 
 
 ## 🚀 Quick Start (In 30 Seconds)
 
-### 1. Public Cloud Endpoint (Instant Access)
-The official cloud endpoint is live 24/7 on Render:
+### 1. Official Cloud Gateway (Instant 24/7 Access)
+The official cloud endpoint is live 24/7 on Render high-availability edge infrastructure:
 - **Base URL:** `https://airaai-8ibs.onrender.com/v1`
-- **Web Terminal:** `https://airaai-8ibs.onrender.com/`
+- **Interactive Web HUD:** `https://airaai-8ibs.onrender.com/`
+- **Authentication:** `api_key="none"` (100% Rate-Limit Free, No Credit Card Required)
 
-### 2. Local Self-Hosted Setup
-```bash
-git clone https://github.com/adameehanairagroup/Aira-AI-Endpoint.git
-cd Aira-AI-Endpoint
-python3 server.py
-```
-
-The gateway is now live on `http://localhost:8080/v1`! 
-
-Open your browser to `http://localhost:8080` to access the **AiraSec Cyber Intelligence Terminal**.
+### 2. Ready-to-Run Code Examples
+Check the [`examples/`](examples/) directory for instant copy-paste snippets:
+- 🐍 [Python (No SDK - requests)](examples/python_requests.py)
+- ⚡ [Python (Official OpenAI SDK)](examples/openai_sdk.py)
+- 💻 [Terminal cURL One-Liner](examples/curl_demo.sh)
+- 🌐 [JavaScript / Browser Fetch](examples/javascript_fetch.js)
 
 ---
 
