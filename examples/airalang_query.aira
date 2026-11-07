@@ -1,0 +1,29 @@
+// ==============================================================================
+// 💎 AiraLang Native AI Query Example
+// Connects to Aira Sovereign AI Gateway (https://airaai-8ibs.onrender.com/v1)
+// Zero-Key, Zero Rate-Limits, 100% Rate-Limit Free & OpenAI Compatible
+//
+// Architected by Er. Adam Eehan (Founder & CEO, Aira Group of Technology)
+// ==============================================================================
+
+import "ai" from "airaai";
+
+// 1. Configure Sovereign Cloud Gateway Endpoint
+// Model options: aira-sec, aira-core, aira-3-coder, aira-3-ultra, aira-3-flash
+ai.set_endpoint("https://airaai-8ibs.onrender.com/v1/chat/completions", "none", "aira-sec");
+
+say "🚀 Querying Aira Sovereign AI Gateway via Native AiraLang...";
+say "------------------------------------------------------------";
+
+// 2. Query AiraSec Cyber Intelligence Model
+let audit_prompt = "Audit this SQL pattern for injection risk and provide a secure parameterized prepared statement: SELECT * FROM users WHERE username = 'admin' AND password = '' OR 1=1;";
+
+let response = ai.ask(audit_prompt);
+
+say "🤖 AiraSec Response:";
+say response;
+say "------------------------------------------------------------";
+say "✅ Query executed successfully via AiraLang Runtime Engine!";
+
+// 3. In-Code AI Directives (@airaai)
+@airaai "verify security audit syntax";

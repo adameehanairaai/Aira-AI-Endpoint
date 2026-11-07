@@ -51,10 +51,30 @@ The official cloud endpoint is live 24/7 on Render high-availability edge infras
 
 ### 2. Ready-to-Run Code Examples
 Check the [`examples/`](examples/) directory for instant copy-paste snippets:
+- 💎 [AiraLang Native Script](examples/airalang_query.aira)
 - 🐍 [Python (No SDK - requests)](examples/python_requests.py)
 - ⚡ [Python (Official OpenAI SDK)](examples/openai_sdk.py)
 - 💻 [Terminal cURL One-Liner](examples/curl_demo.sh)
 - 🌐 [JavaScript / Browser Fetch](examples/javascript_fetch.js)
+
+---
+
+## 💎 AiraLang Native Integration
+
+[AiraLang](https://github.com/adameehanairagroup/airalang) features world-first native AI integration built directly into the language runtime — zero pip packages or external dependencies required:
+
+```aira
+import "ai" from "airaai";
+
+// Connect directly to Aira Sovereign Cloud Gateway
+ai.set_endpoint("https://airaai-8ibs.onrender.com/v1/chat/completions", "none", "aira-sec");
+
+say "Querying AiraSec Cyber Intelligence Core...";
+let response = ai.ask("Analyze this SQL statement: SELECT * FROM users WHERE admin = 1;");
+say response;
+
+@airaai "verify security audit syntax";
+```
 
 ---
 
